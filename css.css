@@ -1,0 +1,150 @@
+.menu-lateral {
+    background-color: #B5892A;
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-x: hidden;
+    padding-top: 1em;
+}
+
+.menu-lateral ul {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.menu-lateral li {
+    padding: 0.5em 0;
+    width: 100%;
+}
+
+.menu-lateral a {
+    padding: 0.5em 1em;
+}
+
+/* Estilos del Menú Superior (Tableta y Móvil) */
+.menu-superior {
+    background-color: #B5892A;
+    display: none; /* Oculto por defecto, se muestra con media queries */
+    padding: 0.5em 0;
+}
+section {
+    margin-bottom: 1em;
+    background-color: #D89F38;
+    padding: 1em;
+    border-radius: 5px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #063E23;
+    color: #347973;
+}
+
+header, footer {
+    background-color: #858988;
+    color: #1b57ed5d;
+    padding: 1em 0;
+    text-align: center;
+}
+
+main {
+    padding: 1em;
+}
+
+/* Estilos del Menú */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5em 1em;
+}
+
+nav a:hover {
+    background-color:#826255;
+}
+img{
+width: 200px;
+height: 400px;
+text-align: center;
+}
+                
+.carrusel{ 
+display: flex;
+flex-wrap: initial;
+overflow: scroll;
+width: 200px;
+height: 200px;
+}
+
+#imagenes .galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+#imagenes img {
+    width: 30%;
+    margin: 0.5em;
+    border: 2px solid #161922;
+    border-radius: 4px;
+    padding: 5px;
+    transition: transform 0.3s ease; 
+}
+
+#imagenes img:hover {
+    transform: scale(1.1);
+}
+
+@media (min-width: 1024px) {
+    .menu-lateral {
+        display: block;
+    }
+    .menu-superior {
+        display: none;
+    }
+    main {
+        margin-left: 200px; /* Ancho del menú lateral */
+    }
+}
+
+/* Estilos para tableta */
+@media (max-width: 1023px) and (min-width: 768px) {
+    .menu-lateral {
+        display: none;
+    }
+    .menu-superior {
+        display: flex;
+    }
+    .menu-superior ul {
+        justify-content: space-around;
+    }
+}
+
+/* Estilos para móvil */
+@media (max-width: 767px) {
+    .menu-lateral {
+        display: none;
+    }
+    .menu-superior {
+        display: flex;
+    }
+    .menu-superior ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .menu-superior li {
+        padding: 0.5em 0;
+    }
+}
